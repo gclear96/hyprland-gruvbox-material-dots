@@ -1,0 +1,12 @@
+* {
+    BG:    #282828FF;
+    BGA:   #353535FF;
+    FG:    #EBDBB2FF;
+    FGA:   #F28FADff;
+    BDR:   #26233Aff;
+    SEL:   #83A598FF;
+    UGT:   #FB4934FF;
+    IMG:   #FAE3B0ff;
+    OFF:   #575268ff;
+    ON:    #ABE9B3ff;
+}
