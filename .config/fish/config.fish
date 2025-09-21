@@ -21,3 +21,4 @@ set PATH $PATH /home/gyarepyon/.local/bin
 
 alias ls 'eza -a --icons --group-directories-first'
 alias cat 'bat -pp'
+alias dotfiles 'git --git-dir="$HOME/.dotfiles" --work-tree="$HOME"'
