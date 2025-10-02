@@ -4,10 +4,9 @@ set -x EDITOR nvim
 set -x fish_greeting ""
 starship init fish | source
 if status is-interactive
-    # Commands to run in interactive sessions can go here
-    #    if not set -q NO_FETCH
-    #   nitch
-    # end
+    if not set -q NO_FETCH
+        fastfetch
+    end
 end
 
 fish_vi_key_bindings
