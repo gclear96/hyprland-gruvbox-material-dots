@@ -305,7 +305,8 @@ c.fonts.web.size.default = 20
 
 c.url.searchengines = {
     # note - if you use duckduckgo, you can make use of its built in bangs, of which there are many! https://duckduckgo.com/bangs
-    "DEFAULT": "https://duckduckgo.com/?q={}",
+    "DEFAULT": "https://felladrin-minisearch.hf.space/?q={}",
+    # "DEFAULT": "https://duckduckgo.com/?q={}",
     "!aw": "https://wiki.archlinux.org/?search={}",
     "!apkg": "https://archlinux.org/packages/?sort=&q={}&maintainer=&flagged=",
     "!gh": "https://github.com/search?o=desc&q={}&s=stars",
@@ -354,13 +355,13 @@ c.tabs.indicator.width = 0  # no tab indicators
 # c.window.transparent = True # apparently not needed
 c.tabs.width = "7%"
 
-# fonts
-c.fonts.default_family = []
-c.fonts.default_size = "13pt"
-c.fonts.web.family.fixed = "monospace"
-c.fonts.web.family.sans_serif = "monospace"
-c.fonts.web.family.serif = "monospace"
-c.fonts.web.family.standard = "monospace"
+# # fonts
+# c.fonts.default_family = []
+# c.fonts.default_size = "13pt"
+# c.fonts.web.family.fixed = "monospace"
+# c.fonts.web.family.sans_serif = "monospace"
+# c.fonts.web.family.serif = "monospace"
+# c.fonts.web.family.standard = "monospace"
 
 # privacy - adjust these settings based on your preference
 # config.set("completion.cmd_history_max_items", 0)
@@ -400,3 +401,9 @@ c.content.blocking.enabled = True
 #         "https://github.com/uBlockOrigin/uAssets/raw/master/filters/quick-fixes.txt",
 #         "https://github.com/uBlockOrigin/uAssets/raw/master/filters/resource-abuse.txt",
 #         "https://github.com/uBlockOrigin/uAssets/raw/master/filters/unbreak.txt"]
+
+# Other settings
+c.downloads.remove_finished = 10
+c.url.start_pages = "https://felladrin-minisearch.hf.space/"
+c.url.default_page = "https://felladrin-minisearch.hf.space/"
+c.auto_save.session = True

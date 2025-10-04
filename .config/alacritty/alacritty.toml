@@ -1,0 +1,66 @@
+# Font configuration
+[font]
+size = 11
+
+[font.normal]
+family = "FiraCode Nerd Font"
+
+[font.bold]
+style = "Bold"
+
+[font.italic]
+style = "Italic"
+
+[font.bold_italic]
+style = "Bold Italic"
+
+# Window settings
+[window]
+dynamic_padding = true
+padding = { x = 15, y = 15 }
+startup_mode = "Windowed"
+dynamic_title = true
+decorations = "Full"
+
+# Set background opacity (Alacritty uses opacity instead of background_opacity)
+opacity = 0.93
+
+# Cursor configuration
+[cursor]
+style = "Underline"
+
+# Mouse settings
+# [mouse]
+# copy_on_select = true
+
+# Selection colors (maps to Kitty's selection_* settings)
+# [selection]
+# background = "#d4be98"
+# foreground = "#32302f"
+
+# Colors configuration
+[colors]
+primary = { background = "#32302f", foreground = "#d4be98" }
+cursor = { cursor = "#a89984", text = "#32302f" }
+
+# Normal colors
+[colors.normal]
+black = "#665c54"
+red = "#ea6962"
+green = "#a9b665"
+yellow = "#e78a4e"
+blue = "#7daea3"
+magenta = "#d3869b"
+cyan = "#89b482"
+white = "#d4be98"
+
+# Bright colors
+[colors.bright]
+black = "#928374"
+red = "#ea6962"
+green = "#a9b665"
+yellow = "#d8a657"
+blue = "#7daea3"
+magenta = "#d3869b"
+cyan = "#89b482"
+white = "#d4be98"
