@@ -23,7 +23,7 @@ dynamic_title = true
 decorations = "Full"
 
 # Set background opacity (Alacritty uses opacity instead of background_opacity)
-opacity = 0.93
+opacity = 0.8
 
 # Cursor configuration
 [cursor]

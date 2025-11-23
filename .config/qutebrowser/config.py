@@ -169,13 +169,13 @@ c.colors.prompts.selected.fg = base05
 c.colors.statusbar.normal.fg = base0B
 
 # Background color of the statusbar.
-c.colors.statusbar.normal.bg = base00
+c.colors.statusbar.normal.bg = "rgba(50, 48, 47, 0.6)"
 
 # Foreground color of the statusbar in insert mode.
 c.colors.statusbar.insert.fg = base00
 
 # Background color of the statusbar in insert mode.
-c.colors.statusbar.insert.bg = base0D
+c.colors.statusbar.insert.bg = "transparent"
 
 # Foreground color of the statusbar in passthrough mode.
 c.colors.statusbar.passthrough.fg = base00
@@ -193,7 +193,7 @@ c.colors.statusbar.private.bg = base01
 c.colors.statusbar.command.fg = base05
 
 # Background color of the statusbar in command mode.
-c.colors.statusbar.command.bg = base00
+c.colors.statusbar.command.bg = "rgba(50, 48, 47, 0.6)"
 
 # Foreground color of the statusbar in private browsing + command mode.
 c.colors.statusbar.command.private.fg = base05
@@ -237,7 +237,7 @@ c.colors.statusbar.url.success.https.fg = base0B
 c.colors.statusbar.url.warn.fg = base0E
 
 # Background color of the tab bar.
-c.colors.tabs.bar.bg = base00
+c.colors.tabs.bar.bg = "rgba(50, 48, 47, 0.6)"
 
 # Color gradient start for the tab indicator.
 c.colors.tabs.indicator.start = base0D
@@ -252,13 +252,13 @@ c.colors.tabs.indicator.error = base08
 c.colors.tabs.odd.fg = base05
 
 # Background color of unselected odd tabs.
-c.colors.tabs.odd.bg = base01
+c.colors.tabs.odd.bg = "rgba(60, 56, 54, 0.6)"
 
 # Foreground color of unselected even tabs.
 c.colors.tabs.even.fg = base05
 
 # Background color of unselected even tabs.
-c.colors.tabs.even.bg = base00
+c.colors.tabs.even.bg = "rgba(60, 56, 54, 0.6)"
 
 # Background color of pinned unselected even tabs.
 c.colors.tabs.pinned.even.bg = base0C
@@ -288,13 +288,13 @@ c.colors.tabs.pinned.selected.odd.fg = base05
 c.colors.tabs.selected.odd.fg = base05
 
 # Background color of selected odd tabs.
-c.colors.tabs.selected.odd.bg = base02
+c.colors.tabs.selected.odd.bg = "rgba(90, 82, 76, 0.6)"
 
 # Foreground color of selected even tabs.
 c.colors.tabs.selected.even.fg = base05
 
 # Background color of selected even tabs.
-c.colors.tabs.selected.even.bg = base02
+c.colors.tabs.selected.even.bg = "rgba(90, 82, 76, 0.6)"
 
 
 # c.url.start_pages = ""
@@ -352,7 +352,7 @@ config.set("colors.webpage.darkmode.enabled", False, "file://*")
 # c.content.user_stylesheets = ["~/.config/qutebrowser/styles/youtube-tweaks.css"]
 c.tabs.padding = {"top": 5, "bottom": 5, "left": 9, "right": 9}
 c.tabs.indicator.width = 0  # no tab indicators
-# c.window.transparent = True # apparently not needed
+c.window.transparent = True
 c.tabs.width = "7%"
 
 # fonts
